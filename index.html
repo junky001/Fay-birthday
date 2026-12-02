@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Fay Blessed!</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Floating Toolbar -->
+    <div class="toolbar">
+        <button id="musicBtn" title="Play birthday tune">🎵</button>
+        <button id="themeBtn" title="Toggle day/night">🌙</button>
+    </div>
+
+    <!-- Balloons -->
+    <div class="balloon" data-color="#ff4081" style="left: 10%; background: #ff4081; animation-duration: 8s;"></div>
+    <div class="balloon" data-color="#ffd700" style="left: 20%; background: #ffd700; animation-duration: 12s; animation-delay: 2s;"></div>
+    <div class="balloon" data-color="#9c27b0" style="left: 80%; background: #9c27b0; animation-duration: 10s; animation-delay: 1s;"></div>
+    <div class="balloon" data-color="#00bcd4" style="left: 90%; background: #00bcd4; animation-duration: 9s; animation-delay: 3s;"></div>
+
+    <div class="card" id="card">
+        <h1>Happy Birthday!</h1>
+        <h2>Dear Fay Blessed 🌸</h2>
+
+        <div class="cake-container" id="cake" title="Click the cake!">🎂</div>
+
+        <!-- ===== NEW: Photo Slideshow ===== -->
+        <div class="polaroid">
+            <img id="slideshowImg" src="images/fay.jpg" alt="Us 💕">
+            <div class="caption">My Beautiful Fay 💖</div>
+            <div class="dots" id="slideshowDots"></div>
+        </div>
+
+        <!-- ===== NEW: Countdown Timer ===== -->
+        <div class="countdown-wrap">
+            <p class="countdown-label">🎉 Countdown to next birthday 🎉</p>
+            <div class="countdown" id="countdown">
+                <div class="unit"><span id="cdDays">--</span><small>days</small></div>
+                <div class="unit"><span id="cdHours">--</span><small>hrs</small></div>
+                <div class="unit"><span id="cdMins">--</span><small>min</small></div>
+                <div class="unit"><span id="cdSecs">--</span><small>sec</small></div>
+            </div>
+        </div>
+
+        <button id="openBtn">Open Your Surprise ✨</button>
+
+        <div id="message" class="hidden">
+            <div class="message">
+                <p>Wishing you a day filled with joy, success, and all the happiness in the world! 🌍✨</p>
+                <p>May this year bring you closer to your dreams. Keep smiling always, Fay! 🎁💖</p>
+            </div>
+
+            <div class="message" style="border-left-color: #9c27b0;">
+                <p id="typedLetter"></p>
+            </div>
+
+            <!-- Gift Box: now reveals the scratch card -->
+            <div class="gift-box" id="giftBox" title="Click me!">🎁</div>
+            <div id="giftMessage" class="hidden" style="margin-top:10px; font-style: italic; color:#d63384;">
+                You're the best thing that ever happened to me. Happy Birthday, bestie! 💝
+            </div>
+
+            <!-- ===== NEW: Scratch-to-Reveal Card ===== -->
+            <div class="scratch-wrap hidden" id="scratchWrap">
+                <p class="scratch-hint">👇 Scratch the card to reveal a secret 👇</p>
+                <div class="scratch-card" id="scratchCard">
+                    <div class="scratch-content" id="scratchContent">
+                        <div style="font-size:2.5rem;">💌</div>
+                        <h3>Fay, you are MAGIC! ✨</h3>
+                        <p>Never forget how loved you are.<br>Here's to a year of laughter, sunshine, and dreams coming true. 💖</p>
+                    </div>
+                    <canvas id="scratchCanvas"></canvas>
+                </div>
+                <button id="resetScratch" class="small-btn">🔄 Reset Scratch</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
